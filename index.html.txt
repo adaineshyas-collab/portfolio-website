@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Aromal Daineshyas</h1>
+    <p>Web Developer | Student</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="Aromal profile picture">
+    <p>I am a student passionate about web development and programming.</p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <ul>
+        <li>Portfolio Website</li>
+        <li>HTML & CSS Practice Project</li>
+        <li>JavaScript Mini Project</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <button onclick="showMessage()">Click to Contact</button>
+</section>
+
+<footer>
+    <p>© 2026 Aromal</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
